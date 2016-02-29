@@ -1,0 +1,1 @@
+This project is a case study on the subject of software architecture development.
